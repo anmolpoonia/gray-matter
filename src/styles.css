@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Your custom styles */
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
